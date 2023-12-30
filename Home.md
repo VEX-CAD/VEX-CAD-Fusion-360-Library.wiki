@@ -9,8 +9,29 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 ## Global
 
 <details>
-<summary>How do I download Autodesk Fusion 360 for free?</summary>
+<summary><b>How do I download Autodesk Fusion 360 for free?</b></summary>
 
 > [Follow this link for a free educational license](https://www.autodesk.com/products/fusion-360/students-teachers-educators). You may have to confirm your enrollment at a school with a document of some sort.
 
 </details> 
+
+<details>
+<summary><b>How do I install the library?</b></summary>
+
+> Download the library [here](https://github.com/vindou/VEX-CAD-Fusion-360-Library/releases/tag/v2.0.0) and follow this video tutorial. 
+
+</details>
+
+<details>
+<summary><b>Why are there little dots all over my parts?</b></summary>
+
+> The dots are called Sketch Points. These can be used for shortcuts to joining metal together. 
+
+</details>
+
+<details>
+<summary><b>My C-Channel and sketch points are in different places?</b></summary>
+
+> You used the Move tool on bodies. Make sure to select the entire component before moving, or select Components in the Move Object dropdown. 
+
+</details>
