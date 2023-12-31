@@ -18,7 +18,7 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 <details>
 <summary><b>How do I install the library?</b></summary>
 
-> Download the library [here](https://github.com/vindou/VEX-CAD-Fusion-360-Library/releases/tag/v2.0.0) and follow this video tutorial. 
+> Download the library [here](https://github.com/vindou/VEX-CAD-Fusion-360-Library/releases/tag/v2.0.0) and follow this [video tutorial](https://www.youtube.com/watch?v=DhSNF_7SHcA). 
 
 </details>
 
