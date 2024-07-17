@@ -35,3 +35,9 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 > You used the Move tool on bodies. Make sure to select the entire component before moving, or select Components in the Move Object dropdown. 
 
 </details>
+
+<details>
+<summary><b>How do I modify the length of axles?</b></summary>
+
+> Select the component and right click. Break link on the component (the option should have a little chain link icon). Press 'E' to extrude, click the flat face of the axle (the side that doesn't have the rounded head) and extrude to the desired length!
+</details>
